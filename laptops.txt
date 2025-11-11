@@ -1,0 +1,25 @@
+Apple;MacBook Pro 16;2899
+Dell;XPS 15;1899
+HP;Pavilion 14;799
+Lenovo;ThinkPad X1;1599
+Asus;VivoBook 15;699
+Apple;MacBook Pro 16 M3;2899
+Apple;MacBook Air 13 M2;1349
+Dell;XPS 15 OLED;1999
+Dell;Inspiron 14;749
+HP;Spectre x360 14;1699
+HP;Pavilion 14;799
+Lenovo;ThinkPad X1 Carbon Gen 11;1799
+Lenovo;IdeaPad 3;599
+Asus;ZenBook 14 OLED;1199
+Asus;VivoBook 15;699
+Acer;Swift X 14;1099
+Acer;Aspire 5;649
+Microsoft;Surface Laptop 5;1549
+MSI;Stealth 16 Studio;2199
+MSI;GF63 Thin;899
+Razer;Blade 15;2899
+Samsung;Galaxy Book3 Pro 14;1599
+Huawei;MateBook X Pro;1699
+Gigabyte;Aero 16;2599
+LG;Gram 17;1799
